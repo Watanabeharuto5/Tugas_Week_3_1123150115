@@ -74,37 +74,38 @@ class MahasiswaAktif extends Mahasiswa implements Pendaftaran {
 
 void main() {
   // Buat object mahasiswa biasa
+  print("----------------------------------------");
   var mhs1 = Mahasiswa(
-    nama: "Budi Santoso",
-    nim: "123456",
-    jurusan: "Informatika",
+    nama: "Evan Alfeus Hendri",
+    nim: "1123150186",
+    jurusan: "Teknik Informatika",
     angkatan: 2022,
   );
   mhs1.tampilkanData();
 
-  print("----------");
+  print("----------------------------------------");
 
   // Buat object asisten dosen
   var asdos = AsistenDosen(
-    nama: "Siti Aminah",
-    nim: "654321",
-    jurusan: "Sistem Informasi",
+    nama: "Az-zahra Nurfadilla Puspita Ayu",
+    nim: "1123150106",
+    jurusan: "Teknik Informatika",
     angkatan: 2021,
     mataKuliah: "Pemrograman Mobile",
   );
   asdos.tampilkanData();
 
-  print("----------");
+  print("----------------------------------------");
 
   // Mahasiswa aktif implementasi interface
   var mhs2 = MahasiswaAktif(
-    nama: "Andi Wijaya",
-    nim: "112233",
-    jurusan: "Teknik Elektro",
+    nama: "Vibra Ayu Karisma",
+    nim: "1123150115",
+    jurusan: "Teknik Informatika",
     angkatan: 2023,
   );
-  mhs2.daftarMatkul("Algoritma");
-  mhs2.daftarMatkul("Basis Data");
+  mhs2.daftarMatkul("Aplikasi Mobile");
+  mhs2.daftarMatkul("Pemograman Basis Data");
   mhs2.tampilkanData();
   print("Matkul yang diambil: ${mhs2.matkulDiambil}");
 }
